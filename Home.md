@@ -1,5 +1,4 @@
 # Funções de mudança de base
-Henrique Marques Lozano - 21 de abril de 2020
 
 ## Introdução 
 Este código foi inspirado pelas longas listas de exercícios, que valiam 0,2 pontos cada, da matéria inicial de Circuitos Lógicos (EEL280) da Universidade Federal do Rio de Janeiro. Agradecemos os curtos prazos que provocaram o nascimento desse projeto. 
@@ -16,4 +15,9 @@ O calculo e comprovação da mudança de base é um processo monótono e irrelev
 - Soma e subtração (futuro)
 - Multiplicação e divisão (futuro)
 
+
+## Referência e links interessantes
+
+## Sobre o autor
+Henrique Marques Lozano, aluno da UFRJ, faz o curso de Engenharia de Controle e Automação e está no segundo período.
 
