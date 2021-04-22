@@ -19,5 +19,8 @@ O calculo e comprovação da mudança de base é um processo monótono e irrelev
 ## Referência e links interessantes
 
 ## Sobre o autor
-Henrique Marques Lozano, aluno da UFRJ, faz o curso de Engenharia de Controle e Automação e está no segundo período.
+> Henrique Marques Lozano
+> Discente da UFRJ
+> Engenharia de Controle e Automação
+> Segundo período
 
