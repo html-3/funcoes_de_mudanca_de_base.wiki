@@ -17,8 +17,10 @@ O calculo e comprovação da mudança de base é um processo monótono e irrelev
 
 
 ## Referência e links interessantes
-[Wikipédia, Conversão de base](https://pt.wikipedia.org/wiki/Convers%C3%A3o_de_base_num%C3%A9rica) \
-[GitHub, Formatação Markdown para GitHub](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
+[Wikipédia, Conversão de base](https://pt.wikipedia.org/wiki/Convers%C3%A3o_de_base_num%C3%A9rica)
+
+## Formatação Markdown para GitHub
+[GitHub, Formatação Markdown para GitHub](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf) \
 [Shaun Lebron, Line-break](https://gist.github.com/shaunlebron/746476e6e7a4d698b373)
 
 ## Links relacionados com Circuitos Lógicos
