@@ -15,7 +15,6 @@ O calculo e comprovação da mudança de base é um processo monótono e irrelev
 7. Soma e subtração (futuro)
 8. Multiplicação e divisão (futuro)
 
-
 ## Referência e links interessantes
 [Wikipédia, Conversão de base](https://pt.wikipedia.org/wiki/Convers%C3%A3o_de_base_num%C3%A9rica)
 
