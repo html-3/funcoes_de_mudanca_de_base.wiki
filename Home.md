@@ -6,21 +6,27 @@ Este código foi inspirado pelas longas listas de exercícios, que valiam 0,2 po
 O calculo e comprovação da mudança de base é um processo monótono e irrelevante quando há calculadoras para fazer tal. No entanto, nem todas as calculadoras tem todas as funcionalidades como demonstrar a logica duma conta ou mostrar números negativos binários. Aqui é onde entra este programa, pelo uso de um menu breve diversas operações e funções podem ser acessadas para facilitar a vida dos estudantes que estão fazendo esta matéria ou que precisam trabalhar com valores noutras bases.
 
 ## Funcionalidades
-- Mudança de base decimal para binário e vice-versa
-- Mudança de base decimal para hexadecimal e vice-versa
-- Mudança de base binário para hexadecimal e vice-versa
-- Mudança de uma base até 20 algarismos para outra qualquer
-- Representação de números fracionais (futuro)
-- Complemento de um e complemento de dois para números negativos (futuro)
-- Soma e subtração (futuro)
-- Multiplicação e divisão (futuro)
+1. Mudança de base decimal para binário e vice-versa
+2. Mudança de base decimal para hexadecimal e vice-versa
+3. Mudança de base binário para hexadecimal e vice-versa
+4. Mudança de uma base até 20 algarismos para outra qualquer
+5. Representação de números fracionais (futuro)
+6. Complemento de um e complemento de dois para números negativos (futuro)
+7. Soma e subtração (futuro)
+8. Multiplicação e divisão (futuro)
 
 
 ## Referência e links interessantes
+[Wikipédia, Conversão de base](https://pt.wikipedia.org/wiki/Convers%C3%A3o_de_base_num%C3%A9rica) \
+[GitHub, Formatação Markdown para GitHub](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
+
+## Links relacionados com Circuitos Lógicos
+[32x8, Lógica booleana](http://www.32x8.com/index.html) \
+[Mapa de Karnaugh e tabela verddade](https://www.profelectro.info/mapa-de-karnaugh-onlie-para-simplificacao-de-funcoes-booleanas-a-partir-da-tabela-da-verdade/)
 
 ## Sobre o autor
-> Henrique Marques Lozano
-> Discente da UFRJ
-> Engenharia de Controle e Automação
+> Henrique Marques Lozano \
+> Discente da UFRJ \
+> Engenharia de Controle e Automação \
 > Segundo período
 
