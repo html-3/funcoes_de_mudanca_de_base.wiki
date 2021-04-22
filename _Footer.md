@@ -1,1 +1,1 @@
-Este projeto foi feito com fins auto-didáticos. Sua descontinuação pode ser feita sem aviso prévio.
+Este projeto tem fins auto-didáticos. Sua descontinuação pode ser feita sem aviso prévio.
