@@ -26,6 +26,9 @@ O calculo e comprovação da mudança de base é um processo monótono e irrelev
 [32x8, Lógica booleana](http://www.32x8.com/index.html) \
 [Mapa de Karnaugh e tabela verddade](https://www.profelectro.info/mapa-de-karnaugh-onlie-para-simplificacao-de-funcoes-booleanas-a-partir-da-tabela-da-verdade/)
 
+## Índice
+[Mudança de base](https://github.com/html-3/funcoes_de_mudanca_de_base/wiki/Mudan%C3%A7a)
+
 ## Sobre o autor
 > Henrique Marques Lozano \
 > Discente da UFRJ \
